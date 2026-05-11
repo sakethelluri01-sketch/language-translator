@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Language Translator Tool</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Language Translator Tool</h1>
+    <p>Enter text and translate it into another language.</p>
+    <p class="name">created by Saketh Elluru</p>
+    <textarea id="inputText" placeholder="Enter text here..."></textarea>
+
+    <div class="language-box">
+      <select id="sourceLang">
+        <option value="en">English</option>
+        <option value="te">Telugu</option>
+        <option value="hi">Hindi</option>
+        <option value="ta">Tamil</option>
+        <option value="fr">French</option>
+        <option value="es">Spanish</option>
+      </select>
+
+      <select id="targetLang">
+        <option value="te">Telugu</option>
+        <option value="en">English</option>
+        <option value="hi">Hindi</option>
+        <option value="ta">Tamil</option>
+        <option value="fr">French</option>
+        <option value="es">Spanish</option>
+      </select>
+    </div>
+
+    <button onclick="translateText()">Translate</button>
+
+    <h2>Translated Text</h2>
+    <div id="outputText">Your translated text will appear here...</div>
+
+    <button onclick="copyText()" class="copy-btn">Copy Text</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
